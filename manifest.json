@@ -1,0 +1,18 @@
+{
+  "name": "SUHAIB GYM",
+  "short_name": "SUHAIB GYM",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080d0c",
+  "theme_color": "#080d0c",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
